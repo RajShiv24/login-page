@@ -1,12 +1,13 @@
 body {
+  padding-top: 200px;
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  height: 100vh;
-  background: linear-gradient(#2A0087,#42006C);
+  height: 84vh;
+  background: linear-gradient(#e70f0f,#42006C);
   
 }
 
