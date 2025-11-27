@@ -17,26 +17,24 @@ const LoginSignup = () => {
     axios.post("http://localhost:5000/signup", { name, email, password })
       .then(res => {
         alert(res.data.message);
-        if (res.data.message === "Signup successful") {
-          navigate("/quiz");
-        }
       });
   };
 
   const handleLogin = () => {
     axios.post("http://localhost:5000/login", { email, password })
       .then(res => {
-        alert(res.data.message);
-        if (res.data.message === "Login successful") {
-          navigate("/quiz");
-        }
-      });
-  };
-
+        alert("login successful");
+        localStorage.setItem("token", res.data.token);  // save token
+        window.location.href = "/quiz";   
+      })
+      .catch(err => {
+    alert("Login failed");
+  });
+  }
   return (
     <div className='container'>
       <div className="header">
-        <div className="text">{action}</div>
+        <div className="text1">{action}</div>
         <div className="underline"></div>
       </div>
 
